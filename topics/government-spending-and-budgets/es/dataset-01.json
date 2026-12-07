@@ -1,0 +1,20 @@
+{
+  "id": "datos-abiertos-espana-placsp-bdns",
+  "name": "Datos Abiertos de España (PLACSP & BDNS)",
+  "topic": "government-spending-and-budgets",
+  "country": "es",
+  "url": "https://github.com/PabloTheBlink/datos-abiertos-espana",
+  "description": "Daily normalized snapshots of Spanish open public procurement tenders (PLACSP) and government grant calls (BDNS), with contracting authorities, budgets, CPV codes, and submission deadlines validated via GitHub Actions.",
+  "provider": "Devetty (compiled from PLACSP and Ministerio de Hacienda BDNS)",
+  "formats": [
+    "CSV",
+    "JSON"
+  ],
+  "size": "~21 MB (CSV + JSON snapshots)",
+  "records": "~13,100 active tenders and grants (26,400+ across all 5 tables)",
+  "license": "CC BY 4.0 (compiled datasets; upstream Spanish public-sector data under Ley 37/2007)",
+  "license_url": "https://github.com/PabloTheBlink/datos-abiertos-espana/blob/main/LICENSE",
+  "access": "open",
+  "commercial_use": "check",
+  "cite": "Datos Abiertos de España (PLACSP & BDNS), Devetty; original data from Plataforma de Contratación del Sector Público and Base de Datos Nacional de Subvenciones"
+}

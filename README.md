@@ -13,7 +13,7 @@ Every entry is a dataset you can actually obtain. The link resolves, the provide
 This repository contains no data — only links and factual metadata about them. Nothing you do here binds you to anyone's terms. The moment you download a dataset, however, that dataset's license applies to you in full: how you may use it, whether you may redistribute it, and whether you may build a commercial product on it.
 
 <!-- BEGIN LICENSE-SUMMARY - generated, do not edit -->
-Of the 489 datasets listed here, **382 permit commercial use**, **28 are non-commercial only**, and **79 have mixed or unclear terms** that you have to check yourself. 409 are a direct download, 78 need a free account, and 2 need a signed agreement.
+Of the 490 datasets listed here, **382 permit commercial use**, **28 are non-commercial only**, and **80 have mixed or unclear terms** that you have to check yourself. 410 are a direct download, 78 need a free account, and 2 need a signed agreement.
 <!-- END LICENSE-SUMMARY -->
 
 So:
@@ -238,7 +238,7 @@ Trip records and transit schedules for routing, demand modelling and urban analy
 
 ## By country
 
-449 datasets across 30 topics and 12 countries, two countries per topic. Each topic links to its own page.
+450 datasets across 30 topics and 12 countries, two countries per topic. Each topic links to its own page.
 
 | Topic | Countries | Datasets |
 | --- | --- | --- |
@@ -257,7 +257,7 @@ Trip records and transit schedules for routing, demand modelling and urban analy
 | [Elections & Voting](topics/elections-and-voting/) | United Kingdom, India, United States | 15 |
 | [Energy & Electricity](topics/energy-and-electricity/) | Germany, France, United Kingdom | 15 |
 | [Financial Markets](topics/financial-markets/) | United Kingdom, India, United States | 15 |
-| [Government Spending & Budgets](topics/government-spending-and-budgets/) | United Kingdom, India, United States | 15 |
+| [Government Spending & Budgets](topics/government-spending-and-budgets/) | Spain, United Kingdom, India, United States | 16 |
 | [Labour & Employment](topics/labour-and-employment/) | Canada, United Kingdom, United States | 15 |
 | [Patents & Trademarks](topics/patents-and-trademarks/) | European Union, Japan, United States | 15 |
 | [Public Health](topics/public-health/) | United Kingdom, India, United States | 15 |
