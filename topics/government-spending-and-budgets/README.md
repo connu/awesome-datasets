@@ -6,9 +6,15 @@ Part of [Awesome Datasets](../../README.md). Entries here are generated from the
 
 ## Contents
 
+- [Spain](#spain)
 - [United Kingdom](#united-kingdom)
 - [India](#india)
 - [United States](#united-states)
+
+## Spain
+
+- [Datos Abiertos de España (PLACSP & BDNS)](https://github.com/PabloTheBlink/datos-abiertos-espana) - Daily normalized snapshots of Spanish open public procurement tenders (PLACSP) and government grant calls (BDNS), with contracting authorities, budgets, CPV codes, and submission deadlines validated via GitHub Actions.
+  <br><sub>Devetty (compiled from PLACSP and Ministerio de Hacienda BDNS) · CSV, JSON · ~21 MB (CSV + JSON snapshots) · ~13,100 active tenders and grants (26,400+ across all 5 tables) · [CC BY 4.0 (compiled datasets; upstream Spanish public-sector data under Ley 37/2007)](https://github.com/PabloTheBlink/datos-abiertos-espana/blob/main/LICENSE) · Direct download · Commercial use: check terms</sub>
 
 ## United Kingdom
 
