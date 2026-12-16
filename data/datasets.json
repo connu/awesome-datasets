@@ -826,6 +826,26 @@
       "cite": "Made with Natural Earth, https://www.naturalearthdata.com/"
     },
     {
+      "id": "restaurant-web-presence",
+      "name": "Restaurant Web Presence",
+      "topic": "geospatial",
+      "url": "https://research.porchandpaige.com/",
+      "description": "Directory location IDs linked to website checks for restaurant samples in 11 cities across five countries, with counts for missing fields, working sites, chain coverage and expired checks.",
+      "provider": "Porch & Paige",
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "size": "~0.8 MB (ZIP)",
+      "records": "32,511 location records (December 2026)",
+      "languages": [],
+      "license": "ODbL 1.0 for the database, with source-specific terms for contents",
+      "license_url": "https://research.porchandpaige.com/licenses/",
+      "access": "open",
+      "commercial_use": "check",
+      "cite": "Porch & Paige, Restaurant Web Presence, December 2026. Directory sources include OpenStreetMap contributors and Overture Maps Foundation."
+    },
+    {
       "id": "fred",
       "name": "FRED (Federal Reserve Economic Data)",
       "topic": "finance-economics",

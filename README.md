@@ -13,7 +13,7 @@ Every entry is a dataset you can actually obtain. The link resolves, the provide
 This repository contains no data — only links and factual metadata about them. Nothing you do here binds you to anyone's terms. The moment you download a dataset, however, that dataset's license applies to you in full: how you may use it, whether you may redistribute it, and whether you may build a commercial product on it.
 
 <!-- BEGIN LICENSE-SUMMARY - generated, do not edit -->
-Of the 489 datasets listed here, **382 permit commercial use**, **28 are non-commercial only**, and **79 have mixed or unclear terms** that you have to check yourself. 409 are a direct download, 78 need a free account, and 2 need a signed agreement.
+Of the 490 datasets listed here, **382 permit commercial use**, **28 are non-commercial only**, and **80 have mixed or unclear terms** that you have to check yourself. 410 are a direct download, 78 need a free account, and 2 need a signed agreement.
 <!-- END LICENSE-SUMMARY -->
 
 So:
@@ -208,6 +208,8 @@ Open map data and cartographic base layers for geocoding, routing and visualisat
   <br><sub>OpenStreetMap Foundation · PBF, XML.BZ2 · ~80 GB (PBF) · 9 billion+ nodes · [ODbL 1.0 (share-alike; attribution required)](https://www.openstreetmap.org/copyright) · Direct download · Commercial use permitted</sub>
 - [Natural Earth](https://www.naturalearthdata.com/downloads/) - Public-domain vector and raster base maps at three cartographic scales, with boundaries, coastlines, rivers, cities and shaded relief built to line up cleanly across layers.
   <br><sub>Natural Earth / NACIS · Shapefile, GeoPackage, GeoTIFF · ~1 GB for the full set · Vector and raster layers at 1:10m, 1:50m and 1:110m · [Public domain](https://www.naturalearthdata.com/about/terms-of-use/) · Direct download · Commercial use permitted</sub>
+- [Restaurant Web Presence](https://research.porchandpaige.com/) - Directory location IDs linked to website checks for restaurant samples in 11 cities across five countries, with counts for missing fields, working sites, chain coverage and expired checks.
+  <br><sub>Porch & Paige · CSV, JSON · ~0.8 MB (ZIP) · 32,511 location records (December 2026) · [ODbL 1.0 for the database, with source-specific terms for contents](https://research.porchandpaige.com/licenses/) · Direct download · Commercial use: check terms</sub>
 
 ### Finance & Economics
 
