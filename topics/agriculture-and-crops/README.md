@@ -8,6 +8,7 @@ Part of [Awesome Datasets](../../README.md). Entries here are generated from the
 
 - [Brazil](#brazil)
 - [India](#india)
+- [Japan](#japan)
 - [United States](#united-states)
 
 ## Brazil
@@ -35,6 +36,11 @@ Part of [Awesome Datasets](../../README.md). Entries here are generated from the
   <br><sub>Ministry of Agriculture and Farmers Welfare · CSV, XLSX, Web dashboard · Varies by report · Crop-wise series across states and seasons · [Government Open Data License - India](https://www.data.gov.in/government-open-data-license-india) · Direct download · Commercial use permitted</sub>
 - [FAOSTAT India](https://www.fao.org/faostat/en/) - Harmonised international agricultural statistics covering production, trade, food balance sheets, land use, emissions and prices for India and 245 other territories.
   <br><sub>Food and Agriculture Organization of the United Nations · CSV, REST API, ZIP · ~20 GB · 245 territories, 1961 onward · [CC BY 4.0](https://www.fao.org/contact-us/terms/en/) · Direct download · Commercial use permitted</sub>
+
+## Japan
+
+- [Japan Green Tea Production & Trade Dataset (1926-2026)](https://github.com/carrabre/japanese-tea-production-data) - One-hundred-year Japanese green tea (aracha) production by prefecture, surveyed tencha output, Kyoto first-harvest auction price ratios, and monthly powdered green tea exports compiled from MAFF Crop Statistics, Kyoto Prefecture Tea Surveys, and MOF/JTEPC trade releases.
+  <br><sub>MAFF Crop Statistics, Kyoto Prefecture & JTEPC (compiled by Prefectures Tea) · CSV, JSON, Frictionless Data Package · ~150 KB · 8 tables spanning 1926-2026 (national, prefecture, tencha, and monthly export series) · [CC BY 4.0 (underlying Japanese government sources under Public Data License 1.0)](https://github.com/carrabre/japanese-tea-production-data/blob/main/LICENSE) · Direct download · Commercial use: check terms</sub>
 
 ## United States
 
