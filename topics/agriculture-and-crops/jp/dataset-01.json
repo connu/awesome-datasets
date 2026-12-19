@@ -1,0 +1,21 @@
+{
+  "id": "japan-green-tea-production-and-trade",
+  "name": "Japan Green Tea Production & Trade Dataset (1926-2026)",
+  "topic": "agriculture-and-crops",
+  "country": "jp",
+  "url": "https://github.com/carrabre/japanese-tea-production-data",
+  "description": "One-hundred-year Japanese green tea (aracha) production by prefecture, surveyed tencha output, Kyoto first-harvest auction price ratios, and monthly powdered green tea exports compiled from MAFF Crop Statistics, Kyoto Prefecture Tea Surveys, and MOF/JTEPC trade releases.",
+  "provider": "MAFF Crop Statistics, Kyoto Prefecture & JTEPC (compiled by Prefectures Tea)",
+  "formats": [
+    "CSV",
+    "JSON",
+    "Frictionless Data Package"
+  ],
+  "size": "~150 KB",
+  "records": "8 tables spanning 1926-2026 (national, prefecture, tencha, and monthly export series)",
+  "license": "CC BY 4.0 (underlying Japanese government sources under Public Data License 1.0)",
+  "license_url": "https://github.com/carrabre/japanese-tea-production-data/blob/main/LICENSE",
+  "access": "open",
+  "commercial_use": "check",
+  "cite": "Prefectures Tea (2026), Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios & Powdered Exports (1926-2026), compiled from MAFF Crop Statistics / e-Stat, Kyoto Prefecture Tea Survey, and JTEPC"
+}
