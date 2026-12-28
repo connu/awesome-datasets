@@ -13,7 +13,7 @@ Every entry is a dataset you can actually obtain. The link resolves, the provide
 This repository contains no data — only links and factual metadata about them. Nothing you do here binds you to anyone's terms. The moment you download a dataset, however, that dataset's license applies to you in full: how you may use it, whether you may redistribute it, and whether you may build a commercial product on it.
 
 <!-- BEGIN LICENSE-SUMMARY - generated, do not edit -->
-Of the 489 datasets listed here, **382 permit commercial use**, **28 are non-commercial only**, and **79 have mixed or unclear terms** that you have to check yourself. 409 are a direct download, 78 need a free account, and 2 need a signed agreement.
+Of the 490 datasets listed here, **383 permit commercial use**, **28 are non-commercial only**, and **79 have mixed or unclear terms** that you have to check yourself. 410 are a direct download, 78 need a free account, and 2 need a signed agreement.
 <!-- END LICENSE-SUMMARY -->
 
 So:
@@ -127,6 +127,8 @@ Annotated text corpora for classification, question answering and language-under
   <br><sub>Stanford AI Lab · Plain text, TAR.GZ · ~80 MB · 50,000 labelled reviews plus 50,000 unlabelled · [Research use; see dataset README](https://ai.stanford.edu/~amaas/data/sentiment/) · Direct download · Commercial use: check terms</sub>
 - [SQuAD 2.0](https://rajpurkar.github.io/SQuAD-explorer/) - Crowd-written questions over Wikipedia paragraphs, combining answerable questions with adversarially written unanswerable ones so models must learn to abstain.
   <br><sub>Stanford NLP Group · JSON · ~45 MB · 150,000 questions (100,000 answerable, 50,000 unanswerable) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Direct download · Commercial use permitted</sub>
+- [StayLocal](https://github.com/Mine-FNL/staylocal) - Open-book extraction benchmark of 140 short documents across seven subsets and four difficulty levels, where a row counts as correct only if every field matches, every evidence span occurs in the document and every abstain field is empty.
+  <br><sub>Mine-FNL · JSONL · ~49 KB · 140 rows · [MIT](https://github.com/Mine-FNL/staylocal/blob/main/LICENSE) · Direct download · Commercial use permitted</sub>
 
 ### Computer Vision
 

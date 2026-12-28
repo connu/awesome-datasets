@@ -450,6 +450,27 @@
       "cite": "Rajpurkar, Jia & Liang (2018), Know What You Don't Know: Unanswerable Questions for SQuAD. ACL 2018"
     },
     {
+      "id": "staylocal",
+      "name": "StayLocal",
+      "topic": "nlp",
+      "url": "https://github.com/Mine-FNL/staylocal",
+      "description": "Open-book extraction benchmark of 140 short documents across seven subsets and four difficulty levels, where a row counts as correct only if every field matches, every evidence span occurs in the document and every abstain field is empty.",
+      "provider": "Mine-FNL",
+      "formats": [
+        "JSONL"
+      ],
+      "size": "~49 KB",
+      "records": "140 rows",
+      "languages": [
+        "English"
+      ],
+      "license": "MIT",
+      "license_url": "https://github.com/Mine-FNL/staylocal/blob/main/LICENSE",
+      "access": "open",
+      "commercial_use": "yes",
+      "cite": "StayLocal, https://github.com/Mine-FNL/staylocal"
+    },
+    {
       "id": "coco",
       "name": "COCO (Common Objects in Context)",
       "topic": "computer-vision",
